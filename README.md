@@ -1,6 +1,6 @@
 # Adaptive RAG Assistant
 
-An educational **Adaptive Retrieval-Augmented Generation** application: a FastAPI backend that decides, for every question, whether to answer directly, search the course documents, or ask a clarifying question — and a React dashboard that shows that decision, the evidence used, and the state of the vector index.
+An **Adaptive Retrieval-Augmented Generation** application: a FastAPI backend that decides, for every question, whether to answer directly, search the course documents, or ask a clarifying question — and a React dashboard that shows that decision, the evidence used, and the state of the vector index.
 
 > **Cost notice:** chat and indexing call the OpenAI API, which is billed per token. Indexing the bundled sample documents (~37 chunks) costs a fraction of a cent; unchanged files are never re-embedded.
 
