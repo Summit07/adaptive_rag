@@ -54,7 +54,7 @@ export default function Header({ connection, health, indexing, onToggleMenu, men
       >
         <Menu size={22} />
       </button>
-      <img src="/logo.png" alt="Adaptive Rag Skills logo" className="brand-logo" width="271" height="186" />
+      <img src="/globe.svg" alt="Adaptive Rag Skills logo" className="brand-logo" width="271" height="186" />
       <div className="brand-text">
         <h1>Adaptive RAG Assistant</h1>
         <p>Intelligent document question answering</p>

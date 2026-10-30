@@ -85,7 +85,7 @@ adaptive/
 │   └── tests/                  # 68 offline tests + 1 optional live test
 └── frontend/
     ├── package.json  vite.config.js  index.html  .env.example
-    ├── public/logo.png         # Adaptive Rag 
+    ├── public/vercel.svg         # Adaptive Rag 
     └── src/
         ├── main.jsx  App.jsx
         ├── api/client.js       # the only place that calls fetch
